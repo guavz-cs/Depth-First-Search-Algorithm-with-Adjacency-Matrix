@@ -1,0 +1,13 @@
+Main Gate,Visitor Center
+Main Gate,Security Bunker
+Visitor Center,T-Rex Paddock
+Visitor Center,Raptor Pen
+Visitor Center,Triceratops Terrace
+T-Rex Paddock,Carnivore Cove
+Triceratops Terrace,Herbivore Hill
+Raptor Pen,Dilophosaurus Dome
+Dilophosaurus Dome,Gallimimus Valley
+Gallimimus Valley,Brachiosaur Bay
+Brachiosaur Bay,Stegosaur Stables
+Stegosaur Stables,Pterodactyl Peak
+Security Bunker,Observation Tower
